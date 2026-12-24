@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#760808">
+<title>Merry Christmas, My Love ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#760808;--wine2:#8d1115;--cream:#fff8ed;--pink:#f4a6b5;--gold:#e7c98c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--wine);color:var(--cream);font-family:"Patrick Hand",cursive;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+.screen{min-height:100svh;padding:34px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.hidden{display:none!important}
+.script{font-family:"Dancing Script",cursive;font-weight:700}
+.serif{font-family:"Playfair Display",serif}
+h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.05;margin:0 0 22px;text-shadow:0 3px 12px #390000}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin:10px 0 20px}
+p{font-size:clamp(1.12rem,2.3vw,1.45rem);line-height:1.65}
+.small-note{font-style:italic;font-size:1.2rem}
+.primary{border:1px solid #f5d9c7;background:#f9e9d9;color:#751013;border-radius:999px;padding:12px 25px;font-size:1.2rem;box-shadow:0 8px 24px #35000066;transition:.2s}
+.primary:hover{transform:translateY(-3px) scale(1.03)}
+.ghost{background:transparent;color:var(--cream);border:1px solid #f8d7c8;border-radius:999px;padding:10px 22px;font-size:1.1rem}
+input{width:min(270px,85vw);padding:14px 18px;border-radius:999px;border:2px solid #f2c6b6;background:#fff8ed;text-align:center;font-size:1.2rem;outline:none;color:#65090b}
+#error{min-height:28px;color:#ffd4d4}
+.decor{position:absolute;opacity:.22;pointer-events:none;font-size:clamp(2rem,7vw,5rem)}
+.d1{top:8%;left:7%}.d2{right:7%;bottom:9%}.d3{right:12%;top:12%}.d4{left:12%;bottom:12%}
+.envelope-wrap{width:min(440px,88vw);height:270px;position:relative;margin:30px auto 18px;cursor:pointer;filter:drop-shadow(0 18px 22px #30000080)}
+.envelope{position:absolute;inset:35px 0 0;background:#a51b20;border-radius:5px;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#b72a2b,#7c090d);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.flap{position:absolute;top:35px;left:0;width:100%;height:150px;background:#97171b;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s;z-index:3}
+.seal{position:absolute;z-index:4;top:140px;left:50%;transform:translateX(-50%);width:74px;height:74px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(#fff4d8,#d7bd87);color:#8b2424;border:5px double #e8d7ae;font-size:2rem}
+.envelope.open .flap{transform:rotateX(180deg)}
+.envelope.open .seal{opacity:0;transition:.3s}
+.tap{font-size:1.3rem;font-style:italic}
+.menu-grid{width:min(1000px,100%);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,4vw,50px);margin:25px auto}
+.gift-choice{background:transparent;border:0;color:var(--cream);display:flex;flex-direction:column;align-items:center;gap:14px;font-family:"Playfair Display",serif;font-size:clamp(1.1rem,2.5vw,1.7rem);transition:.25s}
+.gift-choice:hover{transform:translateY(-8px)}
+.gift-art{height:150px;width:100%;display:grid;place-items:center;font-size:clamp(5rem,12vw,8rem);filter:drop-shadow(0 12px 10px #35000080)}
+.card{background:var(--cream);color:#671013;width:min(1000px,94vw);padding:clamp(25px,5vw,65px);border-radius:4px;box-shadow:0 15px 40px #30000066;position:relative}
+.card p{font-size:clamp(1.15rem,2.2vw,1.5rem)}
+.flower-img{width:min(330px,75vw);max-height:350px;object-fit:cover;border:8px solid #fff3e6;box-shadow:0 10px 28px #35000080;border-radius:4px}
+.photo-grid{width:min(950px,95vw);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,3vw,30px);margin:30px auto}
+.polaroid{background:#fffaf1;padding:10px 10px 35px;box-shadow:0 10px 22px #30000088;transform:rotate(var(--tilt));color:#721015}
+.polaroid img{width:100%;aspect-ratio:1/1.08;object-fit:cover;display:block;background:#ead8ca}
+.polaroid span{display:block;font-family:"Dancing Script",cursive;font-size:1.4rem;padding-top:10px}
+.letter{max-width:1000px;margin:35px auto 10px;padding:clamp(25px,5vw,65px);background:#fffaf1;color:#6f1719;border-radius:3px;box-shadow:0 14px 40px #30000088}
+.letter p{text-align:center;margin:0 auto 28px;max-width:850px;font-size:clamp(1.15rem,2.2vw,1.55rem);line-height:1.7}
+.letter h2{font-family:"Dancing Script",cursive;font-size:clamp(2.4rem,5vw,4rem)}
+.section-title{font-family:"Dancing Script",cursive;font-size:clamp(2.8rem,7vw,5rem);margin:5px 0 22px}
+.gallery-bg{background:radial-gradient(ellipse at center,#94181b 0,#760808 72%)}
+.song-frame{width:min(650px,90vw);aspect-ratio:16/9;border:8px solid #f8e8d8;background:#300709;display:grid;place-items:center;margin:20px auto}
+.song-frame iframe{width:100%;height:100%;border:0}
+.back{margin-top:28px}
+#snowLayer{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}
+.snow{position:absolute;top:-30px;color:#fff4e8;animation:fall linear forwards;text-shadow:0 0 8px white}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.1}}
+.heart{position:fixed;pointer-events:none;z-index:30;animation:floatUp 2.5s ease-out forwards}
+@keyframes floatUp{to{transform:translateY(-180px) scale(1.8);opacity:0}}
+@media(max-width:650px){.menu-grid{gap:5px}.gift-art{height:110px}.photo-grid{grid-template-columns:repeat(2,1fr)}.polaroid:last-child:nth-child(odd){grid-column:1/-1;width:70%;justify-self:center}.envelope-wrap{height:235px}}
+</style>
+</head>
+<body>
+<div id="snowLayer"></div>
+
+<!-- PASSWORD / OPENING ENVELOPE -->
+<section class="screen" id="welcome">
+  <span class="decor d1">✦</span><span class="decor d2">♡</span><span class="decor d3">❄</span>
+  <h1 class="script">Merry Christmas, Love!</h1>
+  <p class="small-note">A little surprise, made just for you...</p>
+  <div id="lockArea">
+    <input id="passcode" type="password" inputmode="numeric" placeholder="Our secret password">
+    <br><button class="primary" id="unlockBtn">Unlock my surprise ♡</button>
+    <div id="error"></div>
+  </div>
+  <div id="envelopeArea" class="hidden">
+    <div class="envelope-wrap" id="envelopeTap" role="button" tabindex="0" aria-label="Open the envelope">
+      <div class="envelope" id="envelope"><div class="flap"></div><div class="seal">♡</div></div>
+    </div>
+    <p class="tap">tap the envelope for the surprise...</p>
+  </div>
+</section>
+
+<!-- THREE GIFT CHOICES -->
+<section class="screen hidden" id="gifts">
+  <span class="decor d1">✧</span><span class="decor d2">♡</span>
+  <h2 class="script">Gifts for you</h2>
+  <p>Every little thing here is made with love.</p>
+  <div class="menu-grid">
+    <button class="gift-choice" data-go="message"><span class="gift-art">💌</span>Message</button>
+    <button class="gift-choice" data-go="memories"><span class="gift-art">🧸</span>Memories</button>
+    <button class="gift-choice" data-go="flowers"><span class="gift-art">💐</span>Flowers</button>
+  </div>
+  <button class="ghost" data-go="flowers">Open your first gift ♡</button>
+</section>
+
+<!-- FLOWERS -->
+<section class="screen hidden" id="flowers">
+  <span class="decor d1">✿</span><span class="decor d2">♡</span>
+  <h2 class="section-title">Flowers for you</h2>
+  <img class="flower-img" src="images/pink-lilies.jpg" alt="Pink lilies for you" onerror="this.style.display='none';document.getElementById('flowerFallback').style.display='block'">
+  <div id="flowerFallback" style="display:none;font-size:7rem">🌷💗🌷</div>
+  <div class="card" style="margin-top:25px">
+    <p>If I could, I would hand these flowers to you in person and watch your beautiful smile light up the room. Since I can't always be there, please accept these virtual lilies as a little reminder of how much you mean to me.</p>
+    <p>Each flower represents my love, appreciation, and gratitude for having you in my life. Just like flowers bloom and grow, my love for you continues to blossom every day. 🌷</p>
+    <p>Sending you the biggest hug and a thousand kisses!</p>
+    <div style="font-size:3rem">💋😘💗</div>
+  </div>
+  <button class="primary back" data-go="memories">Next: our memories ♡</button>
+</section>
+
+<!-- MEMORIES -->
+<section class="screen gallery-bg hidden" id="memories">
+  <h2 class="section-title">Memories Made With You</h2>
+  <p>Every photo tells a story I will always cherish.</p>
+  
+  <div class="card">
+    <p>Every moment holds a little piece of our story—a moment filled with laughter, love, and memories that I'll always cherish. Looking back reminds me how many beautiful moments we've shared and how much happiness you've brought into my life.</p>
+    <p>From the simplest days to the most unforgettable moments, every memory is special because it was spent with you. I can't wait to make even more memories with you in the years to come. 🤍</p>
+  </div>
+  <button class="primary back" data-go="message">Read your Christmas letter 💌</button>
+</section>
+
+<!-- CHRISTMAS LETTER -->
+<section class="screen hidden" id="message">
+  <h2 class="section-title">A letter for my forever love</h2>
+  <div class="letter">
+    <h2>Merry Christmas, Baby Ko! 🤍</h2>
+    <p>My dearest love,</p>
+    <p>Merry Christmas, babyyy! Even though we can't spend this Christmas side by side, I hope you can feel how much love I'm sending your way. If I could wish for one thing this season, it would be to hold you close, hug you tightly, and celebrate with you in person.</p>
+    <p>Thank you for choosing me every single day. Thank you for your patience, understanding, love, and constant support. Thank you for staying beside me even during the days when things weren't easy. Our relationship isn't perfect, but it's real, and that's what makes it so special to me. We've grown together, learned from our mistakes, and continued loving each other through it all.</p>
+    <p>You are my comfort, my safe place, my best friend, and the person who makes ordinary days feel extraordinary. Even from miles away, you make my world brighter. I hope you never forget how loved, appreciated, and cherished you are.</p>
+    <p>My wish is that God continues to guide us, protect our relationship, and give us more chances to grow together. I can't wait for the day when we no longer have to celebrate through screens and can finally make more memories beside each other.</p>
+    <p>Thank you for being my person, my favorite hello, and my sweetest blessing. You are one of the best gifts life has given me.</p>
+    <p>Merry Christmas, my baby. I love you more than words can ever explain, and I will keep choosing you today, tomorrow, and every day after that. 💗</p>
+    <h2>Forever yours,</h2>
+    <h2>MWAHHH! 💋</h2>
+    <p style="font-size:1.8rem">143, always. ♡</p>
+  </div>
+  <button class="ghost back" data-go="gifts">Back to your gifts</button>
+</section>
+
+<script>
+const $ = id => document.getElementById(id);
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.add('hidden'));$(id).classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});}
+$('unlockBtn').addEventListener('click',()=>{
+  if($('passcode').value==='143'){
+    $('error').textContent='';$('lockArea').classList.add('hidden');$('envelopeArea').classList.remove('hidden');
+  }else{$('error').textContent='Not quite, love. Try again ♡';}
+});
+$('passcode').addEventListener('keydown',e=>{if(e.key==='Enter')$('unlockBtn').click();});
+function openEnvelope(){
+  $('envelope').classList.add('open');
+  setTimeout(()=>show('gifts'),850);
+}
+$('envelopeTap').addEventListener('click',openEnvelope);
+$('envelopeTap').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnvelope();}});
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
+document.addEventListener('click',e=>{
+  const h=document.createElement('span');h.className='heart';h.textContent='💗';
+  h.style.left=e.clientX+'px';h.style.top=e.clientY+'px';h.style.fontSize=(16+Math.random()*18)+'px';
+  document.body.appendChild(h);setTimeout(()=>h.remove(),2600);
+});
+setInterval(()=>{
+  const s=document.createElement('span');s.className='snow';s.textContent=Math.random()>.5?'❄':'✦';
+  s.style.left=Math.random()*100+'vw';s.style.fontSize=(10+Math.random()*16)+'px';
+  s.style.animationDuration=(5+Math.random()*6)+'s';$('snowLayer').appendChild(s);
+  setTimeout(()=>s.remove(),11000);
+},350);
+</script>
+</body>
+</html>
